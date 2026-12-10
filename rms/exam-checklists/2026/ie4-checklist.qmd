@@ -82,6 +82,7 @@ For each lecture we list central questions you need to be able to answer. If you
 
 *Bayes booklet, chapters 1 to 4 (together with Lecture 22)*
 
+- [ ] Can you run a Bayesian binomial test in JASP's Summary Statistics module, and read the Bayes factor and the prior and posterior distribution from the output?
 - [ ] How does Bayesian hypothesis testing compare the predictions made by two hypotheses (or models) to update our beliefs about which hypothesis is better?
 - [ ] What is the Bayes factor? Can you calculate it as the ratio of the marginal likelihoods, and interpret, for example, BF~10~ = 20 or BF~10~ = 1/5?
 - [ ] Why is the Bayes factor a relative metric? How does its subscript tell you which hypothesis is compared to which?
@@ -93,17 +94,16 @@ For each lecture we list central questions you need to be able to answer. If you
 
 *Bayes booklet, chapter 5*
 
-- [ ] How does the same flow of inference we saw for the proportion extend to the correlation (ρ) and the t-test (δ)? Why does the prior distribution match the domain of the parameter?
+- [ ] Can you run a t-test and correlation in JASP's Summary Statistics module, and read the Bayes factor and the prior and posterior distribution from the output?
 - [ ] What is a Bayes factor robustness check (or sensitivity analysis), and what does it tell you about the effect of the prior on the Bayes factor?
-- [ ] How can p < 0.05, yet the Bayes factor is close to 1?
 - [ ] What is the difference between "absence of evidence" and "evidence of absence"? Why can a Bayes factor tell them apart, while a non-significant p-value cannot?
 - [ ] How do Bayes and frequentism differ in what they aim for, in monitoring the results as data accumulate, and in the sampling plan?
-- [ ] Why does Bayes not fix all your problems, and how can preregistration and open science help?
+- [ ] How can preregistration and open science help create more robust research?
 
 ## Across Lectures 19 to 24
 
 - [ ] Which test do you use for which research question and design (ANOVA, Kruskal-Wallis, regression, and the tests from earlier lectures)?
-- [ ] Can you run a Bayesian binomial test, t-test and correlation in JASP's Summary Statistics module, and read the Bayes factor and the prior and posterior distribution from the output?
+
 
 ```{=html}
 <script>
