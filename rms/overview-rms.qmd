@@ -80,6 +80,12 @@ if (length(pdfs) == 0) {
 }
 ```
 
+## Exam Checklists
+
+For each interim exam, the central questions per lecture that you need to be able to answer.
+
+- [Interim exam 4 (Lectures 19 to 24)](exam-checklists/2026/ie4-checklist.html)
+
 <!-- ## Exam Practice (OEQ) -->
 
 <!-- Practice with the open-ended (trial) exam questions below; any accompanying data files are linked alongside. -->
